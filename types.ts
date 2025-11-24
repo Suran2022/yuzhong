@@ -17,6 +17,7 @@ export interface Job {
   title: string;
   description: string;
   tags: string[];
+  requirements: string[];
 }
 
 export interface User {
@@ -34,4 +35,4 @@ export interface User {
   };
 }
 
-export type ViewState = 'HOME' | 'LOGIN';
+export type ViewState = 'HOME' | 'LOGIN' | 'DETAIL';

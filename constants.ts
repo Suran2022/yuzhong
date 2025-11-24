@@ -33,8 +33,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '2周',
     type: Category.DEV,
     title: 'React Dashboard UI开发',
-    description: '需要一位熟练掌握React和Tailwind的开发者完成后台管理系统的前端界面...',
+    description: '需要一位熟练掌握React和Tailwind的开发者完成后台管理系统的前端界面。主要包含数据概览、用户管理、权限设置等模块。UI设计稿已准备好（Figma），需高度还原设计。',
     tags: ['React', 'Typescript', 'Admin'],
+    requirements: [
+      '精通React 18及Hooks开发模式',
+      '熟练使用Tailwind CSS进行响应式布局',
+      '代码规范，需有TypeScript使用经验',
+      '能够保证每天至少4小时的开发时间',
+      '有Admin后台开发经验者优先'
+    ]
   },
   {
     id: '2',
@@ -45,8 +52,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '3天',
     type: Category.DESIGN,
     title: '品牌Logo升级设计',
-    description: '寻找极简风格设计师，对现有Logo进行现代化升级，需要提供矢量源文件。',
+    description: '寻找极简风格设计师，对现有Logo进行现代化升级。原品牌是做有机食品的，希望新Logo更能体现自然、纯净的概念。需要提供多种配色方案及最终的矢量源文件。',
     tags: ['Logo', 'VI', 'Minimalist'],
+    requirements: [
+      '拥有3年以上品牌设计经验',
+      '擅长极简主义风格',
+      '熟练使用Illustrator',
+      '需提供过往Logo设计作品集',
+      '能够接受2-3轮的修改反馈'
+    ]
   },
   {
     id: '3',
@@ -57,8 +71,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '1个月',
     type: Category.HARDWARE_VIDEO,
     title: '智能家居宣传片拍摄与剪辑',
-    description: '全流程负责，需包含实拍和简单的3D特效展示产品内部结构。',
+    description: '我们即将发布一款智能门锁，需要全流程负责宣传片的制作。需包含产品实拍（需自行搭建或租赁场景）和简单的3D爆炸图特效展示产品内部精密结构。风格需科技感强。',
     tags: ['AE', 'C4D', 'Shooting'],
+    requirements: [
+      '自带专业拍摄设备（4K画质）',
+      '精通C4D/Blender进行产品建模与渲染',
+      '精通AE/Premiere后期剪辑与特效合成',
+      '有数码产品拍摄经验',
+      '需提供脚本策划方案'
+    ]
   },
   {
     id: '4',
@@ -69,8 +90,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '1天',
     type: Category.COPYWRITING,
     title: '科技类公众号文章撰写',
-    description: '关于AI大模型发展的深度解析，约2000字，需有独到见解。',
+    description: '关于AI大模型发展的深度解析，约2000字。文章需要通俗易懂但有深度，需引用最新的行业数据和报告。主要面向科技爱好者和从业人员。',
     tags: ['Article', 'AI', 'Writing'],
+    requirements: [
+      '关注科技圈动态，对AI有深入了解',
+      '文笔流畅，逻辑清晰，无语病',
+      '能够在24小时内完稿',
+      '需提供过往科技类文章作品',
+      '必须原创，拒绝洗稿'
+    ]
   },
   {
     id: '5',
@@ -81,8 +109,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '1周',
     type: Category.ADS,
     title: '小红书种草投放策略',
-    description: '美妆类目，需要制定详细的投放计划和KOL筛选。',
+    description: '美妆类目（国货眼影），需要制定详细的投放计划。包括KOL/KOC筛选（需提供名单）、内容方向建议、预算分配建议等。目标是提升品牌曝光和ROI。',
     tags: ['Marketing', 'Strategy'],
+    requirements: [
+      '有美妆行业投放经验',
+      '熟悉小红书平台规则和流量机制',
+      '拥有优质的KOL/KOC资源库优先',
+      '需提供过往成功案例数据',
+      '数据分析能力强'
+    ]
   },
   {
     id: '6',
@@ -93,8 +128,15 @@ export const MOCK_JOBS: Job[] = [
     duration: '3周',
     type: Category.DEV,
     title: '微信小程序全栈开发',
-    description: '餐饮点餐小程序，包含用户端和商户端，需对接打印机接口。',
+    description: '餐饮点餐小程序，包含用户端（扫码点餐、支付、会员）和商户端（订单管理、菜品管理、打印机连接）。UI已定，需负责前后端开发及服务器部署。需对接云打印机接口。',
     tags: ['WeChat', 'Fullstack', 'Node.js'],
+    requirements: [
+      '精通微信小程序原生开发或Uni-app',
+      '熟练使用Node.js或Java进行后端开发',
+      '熟悉MySQL/MongoDB数据库设计',
+      '有硬件接口对接经验（打印机/蓝牙）',
+      '能够协助完成小程序上线审核'
+    ]
   },
 ];
 

@@ -4,11 +4,15 @@ import { Clock, Banknote, Calendar } from 'lucide-react';
 
 interface JobCardProps {
   job: Job;
+  onClick?: () => void;
 }
 
-const JobCard: React.FC<JobCardProps> = ({ job }) => {
+const JobCard: React.FC<JobCardProps> = ({ job, onClick }) => {
   return (
-    <div className="group relative w-full bg-white p-6 rounded-lg transition-all duration-300 border border-transparent hover:border-brown-800 hover:shadow-glow mb-4 cursor-pointer">
+    <div 
+      onClick={onClick}
+      className="group relative w-full bg-white p-6 rounded-lg transition-all duration-300 border border-transparent hover:border-brown-800 hover:shadow-glow mb-4 cursor-pointer"
+    >
       <div className="flex justify-between items-start mb-4">
         <div className="flex items-center gap-3">
           <img 
